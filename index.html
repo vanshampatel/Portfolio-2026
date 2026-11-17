@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Vansham's Portfolio</title>
+    <link rel="icon" type="image/jpeg" href="./assets/urlimg.jpg"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>try{if(localStorage.getItem("theme")==="dark")document.body.classList.add("dark-mode")}catch(e){}</script>
+
+    <!-- CURSORS & SCROLL PROGRESS -->
+    <div class="cursor-arrow" id="cursor-arrow"></div>
+    <div class="cursor-circle" id="cursor-circle">
+        <span class="cursor-dot"></span>
+        <span id="cursor-label">Click to Open</span>
+    </div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- LOADER -->
+    <div class="loader-overlay" id="loader-screen">
+        <div class="loader-container">
+            <div class="loader-text">Vansham.Design</div>
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SMOOTH SCROLL CONTAINER -->
+    <div class="scroll-container" id="scroll-container" data-scroll-container>
+
+        <!-- NAVIGATION -->
+        <header class="main-header main-content" id="header-nav">
+            <nav class="nav-container" aria-label="Primary">
+                <div class="nav-links-wrapper">
+                    <a href="#" class="nav-link active" data-route="home">Home</a>
+                    <a href="#case-studies" class="nav-link" data-route="casestudies">Case Studies</a>
+                    <a href="#works-section" class="nav-link" data-route="works">Works</a>
+                    <a href="#" class="nav-link" data-route="playground">Playground</a>
+                </div>
+                <button class="Btn desktop-only" data-route="contact">Get in Touch</button>
+
+                <button class="hamburger-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+
+            <div class="mobile-menu-overlay" id="mobile-menu">
+                <div class="mobile-nav-links-container">
+                    <a href="#" class="mobile-nav-link active" data-route="home">Home</a>
+                    <a href="#case-studies" class="mobile-nav-link" data-route="casestudies">Case Studies</a>
+                    <a href="#works-section" class="mobile-nav-link" data-route="works">Works</a>
+                    <a href="#" class="mobile-nav-link" data-route="playground">Playground</a>
+                    <a href="#contact-section" class="mobile-nav-link" data-route="contact">Get in Touch</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- VIEW 1: PORTFOLIO -->
+        <div id="portfolio-view" class="main-content">
+
+            <!-- HERO -->
+            <main class="hero-section">
+                <div class="hero-text-content">
+                    <p class="hero-subtitle" data-reveal data-hero>WELCOME TO</p>
+                    <h1 class="hero-title" data-reveal data-hero data-delay="1">Vansham’s Portfolio</h1>
+                    <p class="hero-tagline" data-reveal data-hero data-delay="2">Currently obsessed with making digital products feel effortless</p>
+                </div>
+
+                <div class="scrapbook-container" data-reveal="scale" data-hero data-delay="3">
+                    <img src="assets/notebook 1.png" alt="Open notebook background" class="asset-notebook">
+
+                    <div class="asset-lamp standard-hover lamp-wrapper" id="lamp-theme-toggle" data-tip="Switch to Dark" role="button" tabindex="0" aria-label="Toggle dark mode" aria-pressed="false">
+                        <img src="assets/lamp.png" alt="Vintage lantern glowing" class="lamp-light">
+                        <img src="assets/lamp dark.png" alt="" class="lamp-dark">
+                    </div>
+
+                    <img src="assets/child.png" alt="Childhood polaroid picture" class="asset-polaroid-child standard-hover">
+                    <img src="assets/adult.png" alt="Vansham beach polaroid photo" class="asset-polaroid-adult standard-hover">
+                    <img src="assets/hotwheel 1.png" alt="Miniature car toy" class="asset-car standard-hover">
+                    <img src="assets/book mockup 1.png" alt="50 Daily Life UI/UX examples book" class="asset-book standard-hover">
+                    <img src="assets/sketching.png" alt="Wall-E Sketching polaroid" class="asset-sketch standard-hover">
+                    <img src="assets/always.png" alt="Always rule sticky note" class="asset-always standard-hover">
+                    <img src="assets/vansham.png" alt="Vansham bio note" class="asset-bio-card standard-hover">
+                    <img src="assets/aladiin.png" alt="Genie with lamp" class="asset-genie standard-hover">
+                    <img src="assets/camera 1.png" alt="Vintage camera" class="asset-camera">
+                    <img src="assets/slfie.png" alt="Vansham portrait" class="asset-selfie standard-hover">
+                    <img src="assets/fries 1.png" alt="French fries" class="asset-fries standard-hover">
+                    <img src="assets/chowmein 1.png" alt="Noodle bowl" class="asset-noodles standard-hover">
+                </div>
+            </main>
+
+            <!-- ABOUT ME -->
+            <section class="about-section" id="about-me">
+                <div class="about-container">
+                    <h2 class="about-heading" data-scroll data-reveal>About Me</h2>
+                    <div class="about-content-grid">
+                        <div class="about-text-column">
+                            <div class="about-paragraphs">
+                                <p class="about-p" data-scroll data-reveal>
+                                    I'm a self-taught UI/UX Designer, 3 years in I've shipped work across B2G government platforms
+                                    <img src="assets/sgrs.png" alt="SGRS Platform" class="inline-badge-img"> and B2B, B2C Software
+                                    <img src="assets/sembark.png" alt="Sembark Software" class="inline-badge-img">. The work changes, but the feeling I'm chasing doesn't. I want people to use something and just get it, no friction, no second guessing.
+                                </p>
+                                <p class="about-p" data-scroll data-reveal data-delay="1">
+                                    Design didn't start for me in <img src="assets/figma.png" alt="Figma" class="inline-icon-img"> &mdash; <br>it started with curiosity. Long before I knew what <img src="assets/ux.png" alt="UX Badge" class="inline-text-badge"> was, I found myself questioning confusing interfaces, awkward user flows, and everyday digital experiences. Looking back, I realize I was already thinking like a <img src="assets/designer.png" alt="Designer Badge" class="inline-text-badge-long">.
+                                </p>
+                                <p class="about-p" data-scroll data-reveal data-delay="2">
+                                    Outside of work, you'll usually find me <img src="assets/book.png" alt="Book Icon" class="inline-icon-img"> writing about UX, <img src="assets/ballon-removebg-preview 1.png" alt="Hot Air Balloon Icon" class="inline-icon-img"> exploring new places <img src="assets/coffee.png" alt="Coffee Cup Icon" class="inline-icon-img"> hunting for good coffee, experimenting with motion &amp; interactions, capturing travel moments. Those little experiences often inspire my next design.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="about-image-column" data-scroll data-scroll-speed="1">
+                            <div class="interface-mockup-wrapper" data-scroll data-reveal="scale">
+                                <img src="assets/Blue Black and White Modern Photo Collage Computer Interface Instagram Post.png" alt="Mockup" class="mockup-main-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIDEO SHOWCASE -->
+            <section class="video-showcase-container">
+                <div class="video-wrapper" data-scroll data-reveal="scale">
+                    <video src="assets/prtflo video.mp4" autoplay muted loop playsinline class="portfolio-main-video" id="portfolioVideo"></video>
+                </div>
+            </section>
+
+            <!-- CASE STUDIES -->
+            <section class="case-studies-section" id="case-studies">
+                <h2 class="section-heading" data-scroll data-reveal>Case Studies</h2>
+
+                <div class="case-study-card" data-cursor="soon" data-scroll data-reveal>
+                    <div class="coming-soon-pill">
+                        <span class="red-blink-dot"></span>
+                        <span>Coming Soon</span>
+                    </div>
+                    <img src="assets/case studies blurred.png" alt="Case Study Preview" class="case-study-img">
+                </div>
+            </section>
+
+            <!-- WORKS -->
+
+<section class="works-section" id="works-section">
+    <h2 class="section-heading" data-scroll data-reveal>Works</h2>
+
+    <div class="works-columns">
+
+        <div class="work-column">
+
+            <!-- Design System -->
+            <article class="work-card card-large" data-scroll data-reveal>
+                <a href="https://www.figma.com/design/nEz7PR83rgLOzLATJI01ZG/Forge-Design-System?node-id=5428-17729&t=nkWARf2DAeeC9eGy-1"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="card-img-wrap" data-cursor="open">
+                        <img src="assets/forge.png" alt="Design System" loading="lazy" decoding="async">
+                    </div>
+                </a>
+                <div class="card-info">
+                    <h3>Design System</h3>
+                    <p>Designed Forge, a reusable design system with a set of UI components, typography, colours, and styles to maintain consistency across digital products.</p>
+                </div>
+            </article>
+
+            <!-- E-Commerce Dashboard -->
+            <article class="work-card card-small" data-scroll data-reveal>
+                <a href="https://www.figma.com/design/HJaBtzp1ezL3jdayZDYt0q/E-Commerce-Sales-Dashboard?node-id=0-1&t=ythpm8b3baz6B8XM-1"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="card-img-wrap" data-cursor="open">
+                        <img src="assets/e-commerce.png" alt="E-Commerce Sales Dashboard" loading="lazy" decoding="async">
+                    </div>
+                </a>
+                <div class="card-info">
+                    <h3>E-Commerce Sales Dashboard</h3>
+                    <p>Designed an e-commerce sales dashboard to track sales performance, monitor orders, and present key business insights through clear data visualizations and an organized interface.</p>
+                </div>
+            </article>
+
+            <!-- Mindbox AI App -->
+            <article class="work-card card-large" data-scroll data-reveal>
+                <a href="https://www.figma.com/design/rjYFDBYIoGYVxYWsUU9jAh/MindBox-AI-App?node-id=0-1&t=Sauy4vfetgAyqENr-1"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="card-img-wrap" data-cursor="open">
+                        <img src="assets/mindbox ai app .png" alt="AI App" loading="lazy" decoding="async">
+                    </div>
+                </a>
+                <div class="card-info">
+                    <h3>Mindbox AI App</h3>
+                    <p>Designed an AI-powered app that brings assistance across social media, health, sports, and music, with customizable themes to create a more personalized user experience.</p>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="work-column">
+
+            <!-- 15 Landing Pages -->
+            <article class="work-card card-small" data-scroll data-reveal data-delay="1">
+                <a href="https://www.figma.com/design/bE9V153zcgAj0KonULWMDf/15-Landing-Pages?node-id=1-1310&t=nzewk8v08D4MrLv1-1"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="card-img-wrap" data-cursor="open">
+                        <img src="assets/15 landing pages.png" alt="15 Landing Pages" loading="lazy" decoding="async">
+                    </div>
+                </a>
+                <div class="card-info">
+                    <h3>15 Landing Pages</h3>
+                    <p>A collection of 15 landing page designs exploring different layouts, visual styles, and creative approaches to build engaging web experiences.</p>
+                </div>
+            </article>
+
+            <!-- Food Delivery App -->
+            <article class="work-card card-large" data-scroll data-reveal>
+                <a href="https://www.figma.com/design/WWoJbHUNxKIj9HQ8U1Sdvy/Food-Delivery-App?node-id=1-4421&t=GQNjKvuP2XtdvEGB-1"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="card-img-wrap" data-cursor="open">
+                        <img src="assets/food delivery app.png" alt="Food Delivery App" loading="lazy" decoding="async">
+                    </div>
+                </a>
+                <div class="card-info">
+                    <h3>Food Delivery App</h3>
+                    <p>Designed a food delivery app that makes it easy to explore restaurants, browse menus, discover food items, and place orders through a simple and intuitive interface.</p>
+                </div>
+            </article>
+
+            <!-- UI to Coded Websites (Existing functionality unchanged) -->
+            <article class="work-card card-small" data-route="uitocode" data-scroll data-reveal>
+                <div class="card-img-wrap" data-cursor="open">
+                    <img src="assets/ui to code.png" alt="UI to Coded Websites" loading="lazy" decoding="async"
+                         onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+                    <video autoplay loop muted playsinline hidden>
+                        <source src="assets/change course.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="card-info">
+                    <h3>UI to Coded Websites</h3>
+                    <p>Turning creative designs into responsive, interactive websites using HTML, CSS, JavaScript, and modern animation libraries.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+            <!-- WORK EXPERIENCE -->
+            <section class="experience-container" id="work-experience">
+                <h2 class="experience-title" data-scroll data-reveal>Work Experience</h2>
+                <div class="experience-content">
+                    <div class="experience-timeline">
+                        <div class="experience-item" data-scroll data-reveal>
+                            <div class="experience-date-row">
+                                <span class="experience-date">DEC 2024 — SEPT 2026</span>
+                                <span class="experience-date-line"></span>
+                            </div>
+                            <h3>Sembark Tech Pvt. Ltd.</h3>
+                            <p class="experience-role">UI/UX Designer</p>
+                            <p class="experience-desc">Designed end-to-end UI/UX for Sembark, improving conversion through data-backed design iterations and consistent visual language.</p>
+                            <div class="experience-tags">
+                                <span>Design System</span>
+                                <span>User Centered Design</span>
+                                <span>B2B &amp; B2C</span>
+                            </div>
+                        </div>
+
+                        <div class="experience-item" data-scroll data-reveal>
+                            <div class="experience-date-row">
+                                <span class="experience-date">NOV 2023 — DEC 2024</span>
+                                <span class="experience-date-line"></span>
+                            </div>
+                            <h3>SGRS Academic Pvt. Ltd.</h3>
+                            <p class="experience-role">User Experience Designer</p>
+                            <p class="experience-desc">Built Freshflows from scratch — translating complex, multi-stakeholder government workflows and approval chains into simple, usable interfaces.</p>
+                            <div class="experience-tags">
+                                <span>UX Research</span>
+                                <span>A/B Testing</span>
+                                <span>Information Architecture</span>
+                            </div>
+                        </div>
+
+                        <div class="experience-item" data-scroll data-reveal>
+                            <div class="experience-date-row">
+                                <span class="experience-date">SEPT 2023 — NOV 2023</span>
+                                <span class="experience-date-line"></span>
+                            </div>
+                            <h3>Netlink Software Group America.Inc</h3>
+                            <p class="experience-role">UI/UX Intern</p>
+                            <p class="experience-desc">Led end-to-end UX design for 5+ live product features, transforming complex requirements into intuitive user experiences.</p>
+                            <div class="experience-tags">
+                                <span>Wireframing</span>
+                                <span>Prototyping</span>
+                                <span>Interaction Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="experience-gallery" data-scroll data-scroll-speed="1">
+                        <div class="experience-card card-landscape" data-tip="Sembark OG's">
+                            <img src="assets/work experience sembark.png" alt="Sembark Team" loading="lazy" decoding="async">
+                        </div>
+                        <div class="experience-card card-portrait" data-tip="My Work Desk">
+                            <img src="assets/officedesk.png" alt="Work Desk" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OFF THE GRID -->
+            <section class="grid-gallery-section" id="off-the-grid">
+                <div class="portfolio-header" data-scroll data-reveal>
+                    <h2>Off the Grid</h2>
+                    <div class="controls-group desktop-controls">
+                        <button class="nav-btn carousel-prev" aria-label="Previous slide">
+                            <svg viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+                        </button>
+                        <div class="btn-divider"></div>
+                        <button class="nav-btn carousel-next" aria-label="Next slide">
+                            <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="carousel-wrapper" id="wrapper" data-scroll data-reveal="scale">
+                    <div class="carousel-container" id="carousel"></div>
+                </div>
+
+                <div class="controls-group mobile-controls">
+                    <button class="nav-btn carousel-prev" aria-label="Previous slide">
+                        <svg viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+                    </button>
+                    <div class="btn-divider"></div>
+                    <button class="nav-btn carousel-next" aria-label="Next slide">
+                        <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- WORD REVEAL -->
+            <div class="word-reveal-container">
+                <div class="word-reveal-row" data-scroll data-reveal>
+                    <img class="reveal-sticker" src="assets/research left img.png" alt="Research icon" loading="lazy" decoding="async">
+                    <span>RESE</span>
+                    <div class="reveal-image-wrap">
+                        <img src="assets/research1.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/research2.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/research3.png" alt="" loading="lazy" decoding="async">
+                    </div>
+                    <span>ARCH</span>
+                </div>
+                <div class="word-reveal-row" data-scroll data-reveal>
+                    <img class="reveal-sticker" src="assets/strategy left img.png" alt="Strategy icon" loading="lazy" decoding="async">
+                    <span>STRA</span>
+                    <div class="reveal-image-wrap">
+                        <img src="assets/strategy1.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/strategy2.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/strategy3.png" alt="" loading="lazy" decoding="async">
+                    </div>
+                    <span>TEGY</span>
+                </div>
+                <div class="word-reveal-row" data-scroll data-reveal>
+                    <img class="reveal-sticker" src="assets/design left img.png" alt="Design icon" loading="lazy" decoding="async">
+                    <span>DES</span>
+                    <div class="reveal-image-wrap">
+                        <img src="assets/design1.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/design2.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/design3.png" alt="" loading="lazy" decoding="async">
+                    </div>
+                    <span>IGN</span>
+                </div>
+                <div class="word-reveal-row" data-scroll data-reveal>
+                    <img class="reveal-sticker" src="assets/impact left img.png" alt="Impact icon" loading="lazy" decoding="async">
+                    <span>IMP</span>
+                    <div class="reveal-image-wrap">
+                        <img src="assets/impact1.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/impact2.png" alt="" loading="lazy" decoding="async">
+                        <img src="assets/impact3.png" alt="" loading="lazy" decoding="async">
+                    </div>
+                    <span>ACT</span>
+                </div>
+            </div>
+
+            <!-- CONTACT & SKILLS -->
+            <div class="container footer-container" id="contact-section">
+                <div class="bento-grid">
+                    <div class="left-bento">
+                        <div class="card writing-card" data-scroll data-reveal>
+                            <h2>Writing</h2>
+                            <div class="folder-wrapper">
+                                <img src="assets/Container2.png" class="folder-back-img" alt="">
+                                <div class="folder-inner-card">
+                                    <div class="card-text-content">
+                                        <h3>50 Daily Life UI/UX Examples</h3>
+                                        <p>A designer's field book</p>
+                                        <a href="https://vanshampatel.github.io/50-daily-life-uiux-examples-book-website/" class="read-btn">Read &rarr;</a>
+                                    </div>
+                                    <div class="card-image-content">
+                                        <img src="assets/book mockup 1.png" class="book-img" alt="Book Cover">
+                                    </div>
+                                </div>
+                                <img src="assets/Container1.png" class="folder-front-img" alt="">
+                            </div>
+                        </div>
+
+                        <div class="card contact-card" data-scroll data-reveal data-delay="1">
+                            <div class="profile-header">
+                                <div>
+                                    <h2>Vansham Patel</h2>
+                                    <p class="email-text">priyanshupatel877@gmail.com</p>
+                                </div>
+                                <div class="gmail-icon">
+                                    <img src="assets/gmail logo.png" alt="Gmail">
+                                </div>
+                            </div>
+                            <div class="contact-form-mock">
+                                <div class="form-field">
+                                    <span class="label">To</span>
+                                    <span class="value">priyanshupatel877@gmail.com</span>
+                                </div>
+                                <div class="form-field">
+                                    <span class="value font-bold">Let's Chat</span>
+                                </div>
+                                <div class="form-field msg-field">
+                                    <span class="placeholder">Say hello</span>
+                                </div>
+                            </div>
+                            <button class="talk-btn">Email Me</button>
+                        </div>
+                    </div>
+
+                    <div class="right-bento">
+                        <div class="card skills-card" data-scroll data-reveal>
+                            <h2>Skills</h2>
+                            <div class="tags-container">
+                                <span class="tag">Visual Design</span>
+                                <span class="tag">Figma</span>
+                                <span class="tag">Design Engineering</span>
+                                <span class="tag">Prototyping</span>
+                                <span class="tag">Micro Interactions</span>
+                                <span class="tag">UI/UX Design</span>
+                                <span class="tag">Design Systems</span>
+                                <span class="tag">User Research</span>
+                                <span class="tag">UX Strategy</span>
+                                <span class="tag">A/B Testing</span>
+                                <span class="tag">Information Architecture</span>
+                                <span class="tag">Accessibility</span>
+                                <span class="tag">AI Prototyping</span>
+                            </div>
+                        </div>
+
+                        <div class="resume-dev-row" data-scroll data-reveal data-delay="1">
+                            <a href="assets/Vansham Patel UIUX Designer Resume.pdf" download="Vansham Patel UIUX Designer Resume.pdf" class="card resume-card">
+                                <h2>Checkout my resume</h2>
+                                <div class="resume-images-wrapper">
+                                    <img src="assets/star card.png" alt="" class="res-img res-left-img">
+                                    <img src="assets/love card.png" alt="" class="res-img res-right-img">
+                                    <img src="assets/resume card.png" alt="My Resume" class="res-img res-main-img">
+                                </div>
+                            </a>
+
+                            <div class="card visual-card">
+                                <img src="assets/de.jpg" alt="Visual Design" class="visual-img">
+                            </div>
+                        </div>
+
+                        <div class="card socials-card" data-scroll data-reveal data-delay="2">
+                            <a href="https://www.linkedin.com/in/vansham-patel-067181279/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <img src="assets/linkedin.png" alt="LinkedIn" class="social-img">
+                            </a>
+                            <a href="https://www.instagram.com/uiux.vansham/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <img src="assets/instagram.png" alt="Instagram" class="social-img">
+                            </a>
+                            <a href="https://dribbble.com/vansham_12345" target="_blank" rel="noopener noreferrer" aria-label="Dribbble">
+                                <img src="assets/dribble.png" alt="Dribbble" class="social-img">
+                            </a>
+                            <a href="https://www.behance.net/vhmp" target="_blank" rel="noopener noreferrer" aria-label="Behance">
+                                <img src="assets/behance.png" alt="Behance" class="social-img">
+                            </a>
+                            <a href="https://x.com/vanshamp012" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+                                <img src="assets/x.png" alt="Twitter" class="social-img">
+                            </a>
+                            <a href="https://medium.com/@priyanshupatel877" target="_blank" rel="noopener noreferrer" aria-label="Medium">
+                                <img src="assets/medium.png" alt="Medium" class="social-img">
+                            </a>
+                        </div>
+
+                        <footer class="footer">
+                            <p>&copy; 2026 Vansham Patel</p>
+                            <p>Designed in Figma, built with code &amp; caffeine.</p>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VIEW 2: UI TO CODE -->
+        <div id="uitocode-page-view" class="view-hidden">
+            <div class="uitocode-standalone-wrap">
+                <a href="#works-section" class="back-link-btn" data-route="works">&larr; Back to Work</a>
+
+                <h1 class="uitocode-main-title" data-scroll data-reveal>UI to Code</h1>
+
+                <div class="uitocode-list">
+                    <article class="uitocode-item" data-scroll data-reveal>
+                        <a href="https://vanshampatel.github.io/change-course/" target="_blank" rel="noopener noreferrer" class="uitocode-video-wrap" data-cursor="open">
+                            <video autoplay loop muted playsinline>
+                                <source src="assets/change course.mp4" type="video/mp4">
+                            </video>
+                        </a>
+                        <div class="uitocode-card-info">
+                            <h2>Change Course</h2>
+                            <p>A responsive recreation of an Awwwards-recognized website, bringing a food-focused brand to life with interactive product showcases, smooth transitions, and engaging visuals. Built using HTML, CSS, and JavaScript.</p>
+                        </div>
+                    </article>
+
+                    <article class="uitocode-item" data-scroll data-reveal>
+                        <a href="https://vanshampatel.github.io/mirandaa/" target="_blank" rel="noopener noreferrer" class="uitocode-video-wrap" data-cursor="open">
+                            <video autoplay loop muted playsinline>
+                                <source src="assets/miranda.mp4" type="video/mp4">
+                            </video>
+                        </a>
+                        <div class="uitocode-card-info">
+                            <h2>Miranda</h2>
+                            <p>Inspired by traditional newspaper layouts, Miranda transforms editorial content into an immersive digital experience with bold typography, creative layouts, and smooth scrolling animations using HTML, CSS, JavaScript, GSAP, and Locomotive Scroll.</p>
+                        </div>
+                    </article>
+
+                    <article class="uitocode-item" data-scroll data-reveal>
+                        <a href="https://vanshampatel.github.io/rebellion/" target="_blank" rel="noopener noreferrer" class="uitocode-video-wrap" data-cursor="open">
+                            <video autoplay loop muted playsinline>
+                                <source src="assets/company.mp4" type="video/mp4">
+                            </video>
+                        </a>
+                        <div class="uitocode-card-info">
+                            <h2>Rebellion</h2>
+                            <p>A visually engaging service-based website featuring bold layouts, interactive elements, and smooth motion effects. Developed using HTML, CSS, JavaScript, and GSAP to create an engaging browsing experience.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW 3: PLAYGROUND -->
+    <div id="playground-view" class="view-hidden">
+        <canvas id="c"></canvas>
+
+        <button id="reset" class="playground-btn">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.85.83 6.72 2.24L21 8"/>
+                <polyline points="21 3 21 8 16 8"/>
+            </svg>
+            <span>Reset</span>
+        </button>
+
+        <div id="panel">
+            <button id="toggle" class="playground-btn" aria-expanded="false">
+                <span>Experiments</span>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </button>
+            <div id="controls">
+                <label><span>Pressure</span><input type="range" id="r-pressure" min="0" max="100" value="50"></label>
+                <label><span>Gravity</span><input type="range" id="r-gravity" min="-100" max="100" value="30"></label>
+                <label><span>Curliness</span><input type="range" id="r-curl" min="0" max="100" value="50"></label>
+                <label><span>Thickness</span><input type="range" id="r-thick" min="0" max="100" value="40"></label>
+                <label><span>Chaos</span><input type="range" id="r-chaos" min="0" max="100" value="25"></label>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/locomotive-scroll/4.1.3/locomotive-scroll.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
